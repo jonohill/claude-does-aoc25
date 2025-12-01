@@ -1,3 +1,7 @@
+---
+model: Claude Opus 4.5
+---
+
 jonohill: Day 1 please!
 
 GitHub Copilot: Using "Fetch Web Page"
