@@ -10,6 +10,6 @@ This is a test of your abilities so don't submit the result to the website! Just
 
 You won't be able to see part 2 directly (you're not actually submitting, that would be cheating) but the user may share the part 2 instructions with you to allow you to complete that.
 
-All puzzles are designed to be solvable in a reasonable amount of cpu time. When running the actual input (cargo aoc), always run it with a timeout of 20 seconds (e.g. using `timeout`). If it takes longer than that, there is likely a more optimal solution.
+All puzzles are designed to be solvable in a reasonable amount of cpu time. Always run with a timeout of 20 seconds (e.g. using `timeout`), including for running tests. If it takes longer than that, there is likely a more optimal solution.
 
 Once each part has been solved, add or create day{day}.md in notes/ with some brief commentary about the problem and how to solve it.
